@@ -14,11 +14,11 @@ Calculator: This can be used to calculate add, subtract, multiply, divide and ra
 
 Friendly Mode/Conversational Algorithm: You can start a conversation with the AI, although this is yet to be improved. Most questions can be prompted through with a simple "yes" or "no" after S.A.N.E. asks you a question. Every conversation is currently the exact same, which is one thing to be improved in the future. This function can be called with, "Friendly Mode".
 
-Translator: This function is used for translating words. Currently the function only supports a single word so prompting more than one word will unfortunately be invalid and S.A.N.E. will tell you if it is. You can chose from various languages, the codes of which are provided by Google, or those that can be found in the terminal.
+Translator: This function is used for translating words. Currently the function only supports a single word so prompting more than one word will unfortunately be invalid and S.A.N.E. will tell you if it is. You can choose from various languages, the codes of which are provided by Google, or those that can be found in the terminal.
 
 Coin Flip: The Coin Flip is used for betting purposes, like Siri's flip a coin function, this has a 50%, 50% chance of picking either heads or tails. You can call this by saying, "Coin Flip"
 
-Hibernation: You ca use this function as a timer or to sleep the AI for a given amount of time in seconds, if you can not convert the time in seconds easily, consider using the calculator function to calculate time in minutes, or hours, although Beta v1.2 will have support for saying an amount of time then "minutes" or "hours". You can currently call this function by saying "hibernate".
+Hibernation: You can use this function as a timer or to sleep the AI for a given amount of time in seconds. Consider using the calculator function to calculate time in minutes, or hours, although Beta v1.2 will have support for giving a number of minutes or a number of hours. You can currently call this function by saying "hibernate".
 
 Power Off: This function is self explanatory, in that the program exits and the AI turns off completely if you say, "Power Off"
 
