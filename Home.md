@@ -5,4 +5,3 @@ The Semi-Artificial Neural Environment or S.A.N.E. for short is a project I have
 Members:
 Me (Reiningecho90)
 Brady (Blob758)
-![S.A.N.E. Official Logo](https://ibb.co/NpjXTHn)
