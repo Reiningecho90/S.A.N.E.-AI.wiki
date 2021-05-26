@@ -2,6 +2,8 @@ List and explanation of different functions:
 
 User Manual: Look at the official user manual for S.A.N.E., this function also provides the ability for the manual to be read to you, though S.A.N.E.'s own voice. Call this function by saying, "User Manual".
 
+Weather: Be aware of your surroundings with the weather function. You will be able to gather weather data from around the world with this function. YOu have access to all of the data just by saying the word, 'weather'.
+
 Wiki Search: Search the Wikipedia database for any article that you would be able to look up normally on Wikipedia, or that is in the Wikipedia database. Call this function by saying, "Wiki".
 
 Time Check: S.A.N.E. will give you the time that your computer provides (based on selected time zone, or on adjusted time, any region is currently supported. This function can be called by saying "Time".
